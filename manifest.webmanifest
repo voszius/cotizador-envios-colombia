@@ -1,0 +1,20 @@
+{
+  "name": "Cotizador de envíos para vendedores",
+  "short_name": "Cotizador",
+  "description": "Calcula kilos, cajas y tipo de envío para tus pedidos en Colombia.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b1f",
+  "theme_color": "#070b1f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
