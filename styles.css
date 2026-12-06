@@ -4,34 +4,34 @@
    ========================================================= */
 :root {
   /* Colores base */
-  --c-space-0: #03040d;
-  --c-space-1: #070b1f;
-  --c-space-2: #111842;
-  --c-nebula-1: #3b1a6e;
-  --c-nebula-2: #0d4a6b;
-  --c-panel: rgba(13, 19, 48, 0.78);
-  --c-panel-border: rgba(120, 200, 255, 0.18);
+  --c-space-0: #02040a;
+  --c-space-1: #070b16;
+  --c-space-2: #121b31;
+  --c-nebula-1: #3a2a78;
+  --c-nebula-2: #0b4a5e;
+  --c-panel: rgba(14, 21, 38, 0.82);
+  --c-panel-border: rgba(120, 170, 255, 0.16);
   --c-input: rgba(4, 8, 26, 0.85);
   --c-input-border: #3a4880;
 
   /* Texto */
-  --c-text: #eef2ff;
-  --c-text-muted: #b9c3e6;
+  --c-text: #e8eefc;
+  --c-text-muted: #a3b0cf;
   --c-text-dark: #0a0d1f;
 
   /* Acentos */
-  --c-gold: #ffc94a;
-  --c-gold-2: #ff9f1c;
-  --c-cyan: #2ee6ff;
+  --c-gold: #fbbf24;
+  --c-gold-2: #a78bfa;
+  --c-cyan: #22d3ee;
   --c-cyan-2: #00a8d6;
-  --c-danger: #ff6b81;
+  --c-danger: #fb7185;
   --c-warn-bg: rgba(255, 107, 129, 0.12);
-  --c-tip-bg: rgba(46, 230, 255, 0.08);
+  --c-tip-bg: rgba(34, 211, 238, 0.08);
   --c-focus: #fff27a;
 
   /* Brillos */
-  --glow-gold: 0 0 18px rgba(255, 201, 74, 0.45);
-  --glow-cyan: 0 0 18px rgba(46, 230, 255, 0.45);
+  --glow-gold: 0 0 18px rgba(251, 191, 36, 0.40);
+  --glow-cyan: 0 0 18px rgba(34, 211, 238, 0.40);
 
   /* Tipografía (solo fuentes del sistema) */
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
