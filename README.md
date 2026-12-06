@@ -1,5 +1,8 @@
 # Cotizador de envíos para vendedores 📦
 
+[![Captura](og.png)](https://voszius.github.io/cotizador-envios-colombia/)
+
+
 Herramienta gratis para vendedores en línea de Colombia: calcula cuántos kilos te van a cobrar por tu envío, cuántas cajas necesitas y si tu pedido va como **Paquete express** o **Mercancía terrestre**.
 
 👉 **Úsalo aquí:** https://voszius.github.io/cotizador-envios-colombia/
